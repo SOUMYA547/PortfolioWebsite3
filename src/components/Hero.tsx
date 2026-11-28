@@ -6,7 +6,7 @@ import { CyberQuote } from './CyberQuote';
 export const Hero = () => {
   const [text, setText] = useState('');
   const [isTypingComplete, setIsTypingComplete] = useState(false);
-  const fullText = 'Ethical Hacking Learner & Cybersecurity Enthusiast';
+  const fullText = 'Software Developer, AI/ML Engineer and Security Researcher';
 
   useEffect(() => {
     let index = 0;
@@ -25,7 +25,7 @@ export const Hero = () => {
 
   const handleDownloadResume = () => {
     const link = document.createElement('a');
-    link.href = '/Resume_3.pdf';
+    link.href = '/Resume_9.pdf';
     link.download = 'Soumyakanta_Mahapatra_Resume.pdf';
     document.body.appendChild(link);
     link.click();
