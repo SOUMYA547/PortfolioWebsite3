@@ -25,7 +25,7 @@ export const Hero = () => {
 
   const handleDownloadResume = () => {
     const link = document.createElement('a');
-    link.href = '/Resume_9.pdf';
+    link.href = '/Resume 9.pdf';
     link.download = 'Soumyakanta_Mahapatra_Resume.pdf';
     document.body.appendChild(link);
     link.click();
