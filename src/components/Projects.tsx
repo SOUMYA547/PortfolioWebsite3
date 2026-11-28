@@ -41,11 +41,32 @@ export const Projects = () => {
       image: 'https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg'
     },
     {
+      title: 'Preventing Attacks on LLM',
+      description: 'Architected a comprehensive defensive validation system designed to detect, intercept, and safely neutralise adversarial injection prompts, jailbreaks, and data-extraction vectors targeting LLM endpoints.',
+      github: 'https://github.com/SOUMYA547/Persona-Shield-AI',
+      technologies: ['Python', 'Prompt Hardening', 'Guardrails', 'Security Auditing'],
+      image: 'https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg'
+    },
+    {
       title: 'Software Vulnerability Detection System',
       description: 'Advanced system for detecting and identifying software vulnerabilities using machine learning and code analysis.',
       github: 'https://github.com/SOUMYA547/Software-Vulnerability-Detection-System',
       technologies: ['Python', 'ML', 'Security Analysis', 'Code Scanning'],
       image: 'https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg'
+    },
+    {
+      title: 'Malware Detection using ML',
+      description: 'Engineered an end-to-end classification pipeline featuring automated PE parsing and dimensionality reduction to isolate static and dynamic executable characteristics for malware classification.',
+      github: 'https://github.com/SOUMYA547/Malware-Shield-AI',
+      technologies: ['Python', 'Scikit-Learn', 'PE File Feature Extraction', 'Pandas', 'Docker', 'FastAPI', 'venv'],
+      image: 'https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg'
+    },
+    {
+      title: 'Deep learning Eye Tracker and Autism Screener',
+      description: 'Developed a deep learning based eye tracking and autism screening system combining CNN based scanpath image analysis with questionnaire based machine learning, late fusion prediction, and Grad-CAM visualisation to support preliminary ASD screening.',
+      github: 'https://github.com/SOUMYA547/Deep-Learning-Eye-Trackingand-Autism-Screener',
+      technologies: ['Python', 'TensorFlow', 'Keras', 'MobileNetV2', 'Scikit-learn', 'CNN', 'Grad-CAM', 'Streamlit', 'Pandas', 'NumPy'],
+      image: 'https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg'
     },
     {
       title: 'Autonomous Incident Commander',

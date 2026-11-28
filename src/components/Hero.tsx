@@ -25,7 +25,7 @@ export const Hero = () => {
 
   const handleDownloadResume = () => {
     const link = document.createElement('a');
-    link.href = '/Resume 9.pdf';
+    link.href = '/Resume_9.pdf';
     link.download = 'Soumyakanta_Mahapatra_Resume.pdf';
     document.body.appendChild(link);
     link.click();
@@ -40,7 +40,7 @@ export const Hero = () => {
           <div className="mb-6 flex justify-center">
             <div className="relative">
               <img 
-                src="/portfolio.jpg" 
+                src="/My_Profile_Photo.jpeg" 
                 alt="Soumyakanta Mahapatra" 
                 className="w-32 h-32 rounded-full border-4 border-green-400 shadow-lg shadow-green-400/20 object-cover"
               />
