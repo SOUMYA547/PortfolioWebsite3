@@ -6,6 +6,22 @@ import { CyberQuote } from './CyberQuote';
 export const Internships = () => {
   const internships = [
     {
+    title: 'Summer Research Intern',
+    company: 'NIT Rourkela',
+    period: 'May 2026 – July 2026',
+    type: 'Onsite · Rourkela',
+    description: 'Developed a Windows Portable Executable (PE) Malware Detection System using Machine Learning. Extracted static PE features, trained classification models, evaluated performance, and explored feature engineering techniques to improve malware detection accuracy.',
+    skills: ['Malware Analysis', 'Machine Learning', 'PE File Analysis', 'Feature Engineering', 'Python', 'Scikit-learn']
+    },
+    {
+    title: 'Summer Research Intern',
+    company: 'IIIT Vadodara',
+    period: 'May 2026 – July 2026',
+    type: 'Remote',
+    description: 'Designed and implemented a Persona Prompt Attack Detection Framework for Large Language Models (LLMs) using Natural Language Processing techniques. Developed a detection pipeline to identify prompt injection and persona-based jailbreak attempts through linguistic analysis, feature extraction, and machine-learning-based classification.',
+    skills: ['LLM Security', 'Natural Language Processing', 'Prompt Injection Detection', 'Jailbreak Detection', 'Machine Learning', 'Python']
+    },
+    {
       title: 'Cyber Security Internship',
       company: 'Infotact Solutions',
       period: '2025',
@@ -31,7 +47,7 @@ export const Internships = () => {
     },
     {
       title: 'AI Azure Internship',
-      company: 'All India Council for Technical Education (AICTE)',
+      company: 'All India Council for Technical Education (AICTE) X Microsoft',
       period: '2025',
       type: 'Remote',
       description: 'Working with Azure-based AI systems to implement security controls and identify potential vulnerabilities in AI workflows.',
@@ -39,7 +55,7 @@ export const Internships = () => {
     },
     {
       title: 'Cybersecurity Research Intern',
-      company: 'All India Council for Technical Education (AICTE)',
+      company: 'All India Council for Technical Education (AICTE) X IBM',
       period: '2025',
       type: 'Remote',
       description: 'Conducting research on emerging cybersecurity threats and developing mitigation strategies. Implementing advanced security protocols.',
